@@ -1,0 +1,32 @@
+{
+ "started_utc": "2026-12-15T23:10:38Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 PRO 5850U",
+  "nproc": 16,
+  "ram_gb": 28.7,
+  "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "gpu": "none (CPU inference only)"
+ },
+ "llama_cpp": "b13357 (llama-server --version: 1.1.1-dev)",
+ "dataset": "CLINC150 (clinc/oos-eval data_full.json), test+val splits",
+ "seed": 42,
+ "per_intent": 15,
+ "n_oos": 90,
+ "labels": [
+  "accept_reservations",
+  "account_blocked",
+  "alarm",
+  "application_status",
+  "apr",
+  "are_you_a_bot",
+  "balance",
+  "bill_balance",
+  "bill_due",
+  "book_flight",
+  "book_hotel",
+  "calculator"
+ ],
+ "decoding": "greedy (temperature 0, top_k 1), n_predict 6, stop on newline/period",
+ "threads": 16,
+ "context": 2048
+}

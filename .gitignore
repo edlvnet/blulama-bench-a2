@@ -1,0 +1,7 @@
+# Model weights and the CLINC150 copy are large and licensed separately — fetch them (see README).
+models/
+data/
+bin/
+libs/
+*.tar.gz
+__pycache__/
