@@ -1,0 +1,70 @@
+{
+ "n": 400,
+ "acc_small": 0.18,
+ "n_correct": 72,
+ "n_wrong": 328,
+ "auc_p_stem": 0.7121443089430894,
+ "auc_gate_min": 0.6,
+ "gate_pass": true,
+ "p_stem_missing_rate": 0.005,
+ "median_p_stem_correct": 0.5004295,
+ "median_p_stem_wrong": 0.17529450000000002,
+ "taus": {
+  "0.20": {
+   "tau": 0.045654470589235295,
+   "target": 0.2,
+   "realised_calibration_rate": 0.2,
+   "length_rule_fraction": 0.0225
+  },
+  "0.50": {
+   "tau": 0.2144161892593119,
+   "target": 0.5,
+   "realised_calibration_rate": 0.5,
+   "length_rule_fraction": 0.0225
+  }
+ },
+ "curve_taus_descriptive": {
+  "0.10": {
+   "tau": 0.01928205882452941,
+   "target": 0.1,
+   "realised_calibration_rate": 0.1,
+   "length_rule_fraction": 0.0225
+  },
+  "0.30": {
+   "tau": 0.0914479309472915,
+   "target": 0.3,
+   "realised_calibration_rate": 0.3,
+   "length_rule_fraction": 0.0225
+  },
+  "0.40": {
+   "tau": 0.14496056777593608,
+   "target": 0.4,
+   "realised_calibration_rate": 0.4,
+   "length_rule_fraction": 0.0225
+  },
+  "0.60": {
+   "tau": 0.3266681125329693,
+   "target": 0.6,
+   "realised_calibration_rate": 0.6,
+   "length_rule_fraction": 0.0225
+  },
+  "0.70": {
+   "tau": 0.4382855549882122,
+   "target": 0.7,
+   "realised_calibration_rate": 0.7,
+   "length_rule_fraction": 0.0225
+  },
+  "0.80": {
+   "tau": 0.6265090971877008,
+   "target": 0.8,
+   "realised_calibration_rate": 0.8,
+   "length_rule_fraction": 0.0225
+  },
+  "0.90": {
+   "tau": 0.7731554475713325,
+   "target": 0.9,
+   "realised_calibration_rate": 0.9,
+   "length_rule_fraction": 0.0225
+  }
+ }
+}

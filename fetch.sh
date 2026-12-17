@@ -83,10 +83,27 @@ else
   echo "  ok      bin/llama-b13357/llama-server"
 fi
 
-# llama-server needs libgomp.so.1. Most hosts have it; if not, this repo carries a copy
-# in libs/root/usr/lib/x86_64-linux-gnu (router_bench.py puts it on LD_LIBRARY_PATH).
-if ! ldconfig -p 2>/dev/null | grep -q 'libgomp\.so\.1'; then
-  echo "  note: libgomp.so.1 not in the loader path — using libs/ (already on LD_LIBRARY_PATH in router_bench.py)"
+# llama-server links against libgomp.so.1, which is not present on every host and cannot be
+# installed here (no sudo). `apt-get download` only fetches the .deb — nothing is installed —
+# and dpkg -x unpacks it into libs/, which router_bench.py puts on LD_LIBRARY_PATH.
+echo "== libgomp (llama-server needs libgomp.so.1)"
+LG_DIR="libs/root/usr/lib/x86_64-linux-gnu"
+if ldconfig -p 2>/dev/null | grep -q 'libgomp\.so\.1'; then
+  echo "  ok      libgomp.so.1 from the system loader path"
+elif [ -f "$LG_DIR/libgomp.so.1" ]; then
+  echo "  ok      $LG_DIR/libgomp.so.1 (already vendored)"
+else
+  mkdir -p libs
+  ( cd libs && apt-get download libgomp1 >/dev/null 2>&1 ) || true
+  if ls libs/libgomp1_*.deb >/dev/null 2>&1; then
+    ( cd libs && dpkg -x libgomp1_*.deb root )
+    echo "  ok      vendored $(cd libs && ls libgomp1_*.deb)"
+  else
+    echo "!! libgomp.so.1 is missing and could not be vendored." >&2
+    echo "   Fix: install libgomp1 with your package manager, or drop a libgomp.so.1 into" >&2
+    echo "   $LG_DIR and re-run." >&2
+    exit 1
+  fi
 fi
 
 echo

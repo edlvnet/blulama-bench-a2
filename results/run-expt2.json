@@ -1,0 +1,87 @@
+{
+ "experiment": "A2 #2 \u2014 small model + router vs one large model (BANKING77, CPU)",
+ "generated_utc": "2026-12-17T10:05:09+00:00",
+ "machine": {
+  "cpu": "AMD Ryzen 7 PRO 5850U with Radeon Graphics",
+  "nproc": 16,
+  "ram_gb": 26.7,
+  "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "gpu": "none (CPU inference only)"
+ },
+ "llama_cpp": "b13357 (CPU build)",
+ "models": {
+  "small": "models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "large": "models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf"
+ },
+ "server_flags": [
+  "-t",
+  "16",
+  "-c",
+  "4096",
+  "-b",
+  "512",
+  "--no-warmup",
+  "--log-disable"
+ ],
+ "decode": {
+  "n_predict": 10,
+  "temperature": 0.0,
+  "top_k": 1,
+  "repeat_penalty": 1.0,
+  "stop": [
+   "\n"
+  ],
+  "cache_prompt": true,
+  "n_probs": 100
+ },
+ "grammar": "GBNF over the 77 normalised BANKING77 labels (0% unparsed)",
+ "prompt": "Classify the support query into exactly one of the {n} labels below.\nLabels: {labels}\nReply with one label from the list, exactly as written, nothing else.\n\nQuery: {q}\nLabel:",
+ "dataset": {
+  "name": "BANKING77 (PolyAI-LDN)",
+  "licence": "CC BY 4.0",
+  "rows": "10,003 train / 3,080 test / 77 intents",
+  "urls": [
+   "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/train.csv",
+   "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/test.csv"
+  ]
+ },
+ "seeds": {
+  "test_sample": 42,
+  "calibration_split": 7,
+  "bootstrap": 42,
+  "random_control": 42
+ },
+ "n": {
+  "test": 1000,
+  "calibration": 400,
+  "determinism_rerun": 200,
+  "random_control_draws": 500,
+  "bootstrap_resamples": 10000
+ },
+ "length_rule_n_tok_gt": 40,
+ "budgets_preregistered": [
+  0.2,
+  0.5
+ ],
+ "stage_wall_minutes": {
+  "small-calib": 2.68,
+  "large-calib": 18.35,
+  "small": 4.97,
+  "large": 45.38,
+  "small-det": 1.32,
+  "large-det": 9.38,
+  "router20": 15.79,
+  "router50": 26.99
+ },
+ "total_wall_minutes": 124.9,
+ "python": {
+  "version": "3.14.9",
+  "packages": {
+   "sklearn": "1.10.0",
+   "numpy": "2.5.5",
+   "scipy": "1.18.1"
+  }
+ },
+ "cost_usd": 0.0,
+ "cost_note": "own hardware, no rental; timings measured on the host above"
+}

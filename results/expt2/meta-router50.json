@@ -1,0 +1,47 @@
+{
+ "run": "router-0.50",
+ "arm": "router",
+ "budget": 0.5,
+ "tau": 0.2144161892593119,
+ "length_rule_n_tok_gt": 40,
+ "n_requested": 1000,
+ "server_flags": [
+  "-t",
+  "16",
+  "-c",
+  "4096",
+  "-b",
+  "512",
+  "--no-warmup",
+  "--log-disable"
+ ],
+ "decode": {
+  "n_predict": 10,
+  "temperature": 0.0,
+  "top_k": 1,
+  "repeat_penalty": 1.0,
+  "stop": [
+   "\n"
+  ],
+  "cache_prompt": true,
+  "n_probs": 100
+ },
+ "host": {
+  "cpu": "AMD Ryzen 7 PRO 5850U with Radeon Graphics",
+  "nproc": 16,
+  "ram_gb": 26.7,
+  "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "gpu": "none (CPU inference only)"
+ },
+ "started_utc": "2026-12-17T09:38:05+00:00",
+ "model_load_s": 6.25,
+ "ended_utc": "2026-12-17T10:05:04+00:00",
+ "wall_s": 1619.52,
+ "n": 1000,
+ "escalation_rate": 0.461,
+ "acc": 0.42,
+ "sum_small_s": 362.36,
+ "sum_large_s": 1249.18,
+ "mean_wall_s": 1.6115,
+ "trace": "items-router50-trace.jsonl"
+}

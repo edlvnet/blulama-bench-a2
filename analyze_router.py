@@ -436,19 +436,32 @@ def evaluate(limit: int | None = None, small_tag: str = "small", large_tag: str 
                       "gap_closed": (acc - acc_a) / (acc_b - acc_a) if acc_b != acc_a else None})
 
     # ---- end-to-end router validation vs the cost model (design §5: within 10%)
+    # The cost model is built from warm per-item means (first 3 samples of each server start
+    # excluded, per §5), so the e2e pass is compared the same way: the raw mean includes one
+    # cold small call and one cold large call and would double-count model load.
     e2e = {}
     for b in BUDGETS:
         path = os.path.join(RES, f"meta-router{int(b*100)}.json")
         if not os.path.exists(path):
             continue
         m = load_json(path)
+        trace_name = m.get("trace") or f"items-router{int(b*100)}-trace.jsonl"
+        trace_path = os.path.join(RES, trace_name)
+        warm = None
+        if os.path.exists(trace_path):
+            walls = [r["wall_small_s"] + r["wall_large_s"] for r in load_jsonl(trace_path)]
+            warm = walls[3:] if len(walls) > 3 else walls
         predicted = small_mean + m["escalation_rate"] * large_mean
-        measured = m["mean_wall_s"]
+        measured_raw = m["mean_wall_s"]
+        measured = mean(warm) if warm else measured_raw
         e2e[f"{b:.2f}"] = {
             "n": m["n"], "escalation_rate_measured": m["escalation_rate"],
-            "mean_wall_measured_s": measured, "mean_wall_predicted_s": predicted,
+            "mean_wall_measured_s": measured, "mean_wall_measured_raw_s": measured_raw,
+            "mean_wall_predicted_s": predicted,
             "rel_diff": (measured - predicted) / predicted if predicted else None,
+            "rel_diff_raw": (measured_raw - predicted) / predicted if predicted else None,
             "within_10pct": abs(measured - predicted) <= 0.10 * predicted,
+            "warm_n": len(warm) if warm else None,
             "accuracy_measured": m["acc"], "model_accuracy": arms[f"C@{b:.2f}"]["accuracy"],
             "acc_diff": m["acc"] - arms[f"C@{b:.2f}"]["accuracy"],
         }
@@ -665,12 +678,19 @@ def render_table(s: dict, arms: dict, ordered: list[str]) -> str:
     L.append("")
     if s["e2e_validation"]:
         L.append("## End-to-end router validation (design §5: cost model within 10%)\n")
-        L.append("| budget | n | escalation (measured) | mean wall measured | cost model | rel. diff | accuracy measured vs model |")
-        L.append("|---|---|---|---|---|---|---|")
+        L.append("The cost model is `small_mean + rate x large_mean`. It is checked against a real "
+                 "two-server pass, comparing warm means (first 3 samples of each server start excluded, "
+                 "as everywhere else in this file); the all-samples mean is shown too, because it carries "
+                 "the one cold small call and one cold large call.\n")
+        L.append("| budget | n | escalation (measured) | mean wall, warm | mean wall, all | cost model | rel. diff (warm) | accuracy measured vs model |")
+        L.append("|---|---|---|---|---|---|---|---|")
         for b, v in s["e2e_validation"].items():
             L.append(f"| {b} | {v['n']} | {fmt_pct(v['escalation_rate_measured'])} | "
-                     f"{v['mean_wall_measured_s']*1000:.0f} ms | {v['mean_wall_predicted_s']*1000:.0f} ms | "
-                     f"{100*v['rel_diff']:+.1f}% | {fmt_pct(v['accuracy_measured'])} vs "
+                     f"{v['mean_wall_measured_s']*1000:.0f} ms | "
+                     f"{v.get('mean_wall_measured_raw_s', v['mean_wall_measured_s'])*1000:.0f} ms | "
+                     f"{v['mean_wall_predicted_s']*1000:.0f} ms | "
+                     f"{100*v['rel_diff']:+.1f}% {'(within 10%)' if v['within_10pct'] else '(OUTSIDE 10%)'} | "
+                     f"{fmt_pct(v['accuracy_measured'])} vs "
                      f"{fmt_pct(v['model_accuracy'])} ({v['acc_diff']:+.4f}) |")
         L.append("")
     if s["determinism"]:
