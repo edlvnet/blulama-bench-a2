@@ -84,7 +84,7 @@ the large model, on a 77-way intent-classification task?
 85% while maintaining 95% GPT-4 performance on MT Bench." What we can and cannot test of that claim:
 
 - **we test the mechanism** — confidence-gated escalation at a pre-registered escalation budget — not their number;
-- **the cost ratio is ours, measured**: no GPT-4, no third-party billing, so the 8× here is the wall-clock ratio
+- **the cost ratio is ours, measured**: no GPT-4, no third-party billing, so the 9.09× here is the wall-clock ratio
   between a 0.5B and a 7B on one CPU host, not a list-price ratio;
 - **no preference-trained router**: RouteLLM's `mf`/`bert` routers need Arena data and an embedding API, so our
   routers are a rule and a logistic regression — the cheap end of the spectrum.
