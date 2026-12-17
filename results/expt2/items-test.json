@@ -1,0 +1,5002 @@
+[
+ {
+  "i": 1,
+  "text": "Can i get a single use virtual card",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 2,
+  "text": "Can you freeze my card it was stolen",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 3,
+  "text": "The exchange rates are?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 4,
+  "text": "What all am I required to show for the identity check?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 5,
+  "text": "got married and need to change name",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 6,
+  "text": "My top-up showed as complete, but it's no longer there! What's going on here?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 7,
+  "text": "Is my currency okay to add money with?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 8,
+  "text": "I couldn't use my contactless this morning, it wasn't accepted.",
+  "gold": "contactless_not_working"
+ },
+ {
+  "i": 9,
+  "text": "What kind of documents do I need for the identity check?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 10,
+  "text": "I need AUD not GBP, how do I change it?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 11,
+  "text": "Is there a fee to exchange foreign money?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 12,
+  "text": "Do I need any kind of documentation for the identity check?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 13,
+  "text": "What extra charges are there?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 14,
+  "text": "Is there a way to top-up automatically?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 15,
+  "text": "Can I give a second card to my daughter?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 16,
+  "text": "My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 17,
+  "text": "You did not apply the correct exchange rate for an item that I bought.",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 18,
+  "text": "the card payment exchange rate is wrong",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 19,
+  "text": "My card stopped working",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 20,
+  "text": "Which cards do you guys support? I want to top up using my credit card.",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 21,
+  "text": "Where can I go to get a virtual card?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 22,
+  "text": "How long does a funds transfer take from one back to another?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 23,
+  "text": "How can I top up with this cheque I got?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 24,
+  "text": "How do your exchange rates work?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 25,
+  "text": "The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 26,
+  "text": "When would my card be charged an extra fee for a transaction?",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 27,
+  "text": "When my card expires do you send a new card?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 28,
+  "text": "I think my top up did not work",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 29,
+  "text": "How do I use my new card?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 30,
+  "text": "Why was I charged a fee for a transfer?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 31,
+  "text": "I want to get an item refunded",
+  "gold": "request_refund"
+ },
+ {
+  "i": 32,
+  "text": "Are US credit cards accepted?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 33,
+  "text": "Why do you keep declining my payment? I tried several times already with this card and it's just not working",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 34,
+  "text": "I need to get some more physical cards.",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 35,
+  "text": "How can I modify my details?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 36,
+  "text": "I think something went wrong with my card delivery as I haven't received it yet.",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 37,
+  "text": "Can you look into my top up please.  I made it over three hours ago and yet it's still pending.",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 38,
+  "text": "I just got my card and want to use it, how do I activate my card?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 39,
+  "text": "If the transfer details have already but reviewed and confirmed that they are correct, what other reason would cause my transfer to be declined?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 40,
+  "text": "How many times can I use a disposable card?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 41,
+  "text": "I need to update my info.",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 42,
+  "text": "What us the fee to transfer money from my bank?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 43,
+  "text": "I need support options, I want to top my card",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 44,
+  "text": "Tell me how many transactions I can do with a disposable card.",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 45,
+  "text": "Can I change to another currency?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 46,
+  "text": "How can I resolve a problem where my card won't go through at all?",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 47,
+  "text": "I need a new passcode.",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 48,
+  "text": "How can i check if my card is working?",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 49,
+  "text": "Where can I withdrawal my money?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 50,
+  "text": "Someone is using my account to do online shopping! Please freeze it asap",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 51,
+  "text": "Can I send a cheque to do my top ups?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 52,
+  "text": "There is a payment that is not mine in the app.  Please advise/",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 53,
+  "text": "Why is there an extra 1 pound charge on my card?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 54,
+  "text": "I got my American Express in Apple Bay but top up is not working",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 55,
+  "text": "i want to close an account but im not sure about setting up a new one in the future, what do you recommend",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 56,
+  "text": "why isnt my account allowing transfers",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 57,
+  "text": "How old do I need to be to open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 58,
+  "text": "Can you help me reset my password?",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 59,
+  "text": "Will it automatically top-up or do I need to do that manually if there isn't much cash left?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 60,
+  "text": "Can this be used to receive my salary?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 61,
+  "text": "I cannot verify my identity",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 62,
+  "text": "When I got cash, my exchange rate was wrong.",
+  "gold": "wrong_exchange_rate_for_cash_withdrawal"
+ },
+ {
+  "i": 63,
+  "text": "Why doesn't my disposable virtual card work?",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 64,
+  "text": "There is a direct debit that's not mine.",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 65,
+  "text": "Can you give me information about verification code?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 66,
+  "text": "I didn't receive the right amount of cash back",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 67,
+  "text": "How come you charge for cash withdrawals? I withdrew cash after buying groceries today, and there seems to be a new fee",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 68,
+  "text": "I'm just wondering when my card will get here.",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 69,
+  "text": "I am seeing an extra fee on my statement what is that for?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 70,
+  "text": "How long until my transfer will be available to me",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 71,
+  "text": "Can you tell me where I can order a virtual card?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 72,
+  "text": "Why do you require so many identity details?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 73,
+  "text": "If there isn't much money left can it automatically top-up?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 74,
+  "text": "Where are the virtual cards located?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 75,
+  "text": "Can I get some money exchanged?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 76,
+  "text": "Do you have a list of countries you operate in?",
+  "gold": "country_support"
+ },
+ {
+  "i": 77,
+  "text": "What do I need to do to verify my identity?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 78,
+  "text": "How long do transfer pend for?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 79,
+  "text": "I would like to order a disposable virtual card. How can I do this?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 80,
+  "text": "What is this direct debit I am seeing?",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 81,
+  "text": "OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 82,
+  "text": "Someone has taken my money and I don't know who",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 83,
+  "text": "How many miles away is the ATM?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 84,
+  "text": "I've just moved address from a place in Durham to a place in Walton-On-The-Naze.  I have a new landlord at my new house and they haven't got my payment but I know I sent it on time, can you check they got it please?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 85,
+  "text": "I need to cancel my card that got stolen a little while ago. Someone has already taken some money out and I don't want them to take anymore. Can you please do that?",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 86,
+  "text": "Why would there be a payment on my account I don't recognize?",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 87,
+  "text": "What are the steps to activating a new card?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 88,
+  "text": "does it cost to exchange currencies?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 89,
+  "text": "Why caused my top up to not work?",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 90,
+  "text": "Can I have my card delivered on a specific day?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 91,
+  "text": "Where can you deliver cards?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 92,
+  "text": "can i get a description of how to use a disposable virtual card",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 93,
+  "text": "I transferred the wrong amount and would like to cancel the transaction.",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 94,
+  "text": "I couldn't make a transfer to a beneficiary!",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 95,
+  "text": "Is it possible to tell if my top up has reverted?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 96,
+  "text": "What does it mean when my top up is saying  still pending?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 97,
+  "text": "This company is terrible! Can you delete my account?",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 98,
+  "text": "My passcode doesn't work",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 99,
+  "text": "What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 100,
+  "text": "I have a disposable virtual card here, so would you tell me what to do with it?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 101,
+  "text": "Will there be any extra fees for European bank card for top up?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 102,
+  "text": "Please help me make a transfer. I keep receiving an error and I'm trying to make the initial mortgage payment for a flat I'm buying. What is the deal here?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 103,
+  "text": "How can I use American Express to add money to my account?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 104,
+  "text": "Will I get charged for topping off my card?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 105,
+  "text": "Use credit card to transfer money",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 106,
+  "text": "I have a pending transaction in my app. How is it still pending if I pulled the cash out from the ATM earlier?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 107,
+  "text": "Where is the virtual card located?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 108,
+  "text": "The rate of exchange for my card payment is incorrect",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 109,
+  "text": "Do I get a choice between Visa and Mastercard?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 110,
+  "text": "I think my phone is either lost or stolen.",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 111,
+  "text": "Can you freeze my account?  I just saw there are transactions on my account that I don't recognize.  How can I fix this?",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 112,
+  "text": "Can I exchange currencies?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 113,
+  "text": "Where is the transaction I made to a friend?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 114,
+  "text": "I don't understand how to top up my account, can you please explain the process?",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 115,
+  "text": "going to need a new card what are the fees and time it takes",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 116,
+  "text": "How to decide if I get a Visa or Mastercard?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 117,
+  "text": "I sent some money and the receiver can't access it.",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 118,
+  "text": "When will my balance update after a transfer?",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 119,
+  "text": "How many days does it take until funds are in my account?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 120,
+  "text": "Why is a payment showing up on my card as pending?",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 121,
+  "text": "Will I be able to get a disposable virtual card as well?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 122,
+  "text": "How long does it take for a money transfer to show?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 123,
+  "text": "How do I make contactless work",
+  "gold": "contactless_not_working"
+ },
+ {
+  "i": 124,
+  "text": "An unauthorized payment is in my app",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 125,
+  "text": "Am I able to get a card in EU?",
+  "gold": "country_support"
+ },
+ {
+  "i": 126,
+  "text": "I put money into my account for the minimum balance but the application didn't accept.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 127,
+  "text": "Why would a transfer fail?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 128,
+  "text": "im not paying this transfer fee",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 129,
+  "text": "I deposited cash this morning and I am still waiting",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 130,
+  "text": "How do I verify a top-up?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 131,
+  "text": "I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 132,
+  "text": "I don't understand why it says I have to verify the top-up.",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 133,
+  "text": "I had a payment that I made and it's been some amount of time and would like to know when it's suppose to go though.",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 134,
+  "text": "I have a strange direct debit in my statement",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 135,
+  "text": "How do I transfer funds from my American Express into my account?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 136,
+  "text": "I've been unable to pay contactless with my card for over a week now. Is there a way to fix this issue?",
+  "gold": "contactless_not_working"
+ },
+ {
+  "i": 137,
+  "text": "Hello, My money went through for my purchase but now I got contacted from the seller noting that they didn't receive it. Then the money was returned to my account and I'm not sure why this occurred. So if you can resolve this issue please.",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 138,
+  "text": "How can I lookup where funds came from?",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 139,
+  "text": "Help me.  My card doesn't work.",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 140,
+  "text": "Can you help me with a weird charge?  It's a pound charge that never goes away from the statement view on the app I'm using.  It's not described as anything but \"Pending\", and that status has never changed during the last two days.",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 141,
+  "text": "Help.  I have a stolen card!",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 142,
+  "text": "Do you do SWIFT transfers?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 143,
+  "text": "The exchange rate you gave me for my cash withdrawal is wrong",
+  "gold": "wrong_exchange_rate_for_cash_withdrawal"
+ },
+ {
+  "i": 144,
+  "text": "What's going on with the top-up? All it says is pending, pending, pending! I use your service several times a week and have never had a problem before! What's going on here?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 145,
+  "text": "When I travel, what will it cost to switch for my currency?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 146,
+  "text": "Why did my transfer decline",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 147,
+  "text": "Can I top up with a cheque?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 148,
+  "text": "What options do I have for holding currencies?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 149,
+  "text": "I was declined when I tried to get cash.",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 150,
+  "text": "The ATM did not allow me to withdraw",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 151,
+  "text": "Can I top up by cheque?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 152,
+  "text": "I want to delete my account. I'm unhappy with the service you're providing.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 153,
+  "text": "Why did I get a message saying that my transfer is not possible?  I have done this before no problem.  Please fix.",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 154,
+  "text": "I see my top-up was canceled, but why?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 155,
+  "text": "How do I deposit my paycheck to this account?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 156,
+  "text": "How do I add the card to my account?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 157,
+  "text": "Are there any extra hidden fees for exchanging currencies?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 158,
+  "text": "Some idiot stole my card.",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 159,
+  "text": "Is there a charge for a foreign currency exchange?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 160,
+  "text": "Why was a transfer to an account not allowed?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 161,
+  "text": "There are some strange charges on my card that I didn't make from a few days ago.  Is my card stolen and if so should I cancel it?  Will I get refunded the charges?",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 162,
+  "text": "When can I order a disposable virtual card?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 163,
+  "text": "I live in the US but want to get a card",
+  "gold": "country_support"
+ },
+ {
+  "i": 164,
+  "text": "What are the countries you operate in.",
+  "gold": "country_support"
+ },
+ {
+  "i": 165,
+  "text": "Why doesn't the app believe I am who I say I am?",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 166,
+  "text": "I requested a refund from a merchant days ago but I do not see it in my account.",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 167,
+  "text": "I've already topped up, but I cannot see the funds being available. What happened?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 168,
+  "text": "Why hasn't my transfer gone through yet?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 169,
+  "text": "still waiting on my new card",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 170,
+  "text": "I tired to deposit some cash into my account but it's not there",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 171,
+  "text": "How long until the money is in my account?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 172,
+  "text": "How can I tell what the limit is to top-ups?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 173,
+  "text": "When will money be available in my account?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 174,
+  "text": "I think I want AUD and not GBP, can you help?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 175,
+  "text": "I took out money from a transaction machine and it exchanged the wrong dollar value amount from another currency!",
+  "gold": "wrong_exchange_rate_for_cash_withdrawal"
+ },
+ {
+  "i": 176,
+  "text": "I am having difficulties to verify my identity.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 177,
+  "text": "how do i get a virtual card for one time use",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 178,
+  "text": "I was charged extra for a withdrawal",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 179,
+  "text": "Will I get a real card?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 180,
+  "text": "Please help me get a new card, I reside in the United States.",
+  "gold": "country_support"
+ },
+ {
+  "i": 181,
+  "text": "What do I do when my card is about to expire?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 182,
+  "text": "I do not know my passcode.",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 183,
+  "text": "top up did not complete",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 184,
+  "text": "What is the maximum I can transfer before I incur fees?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 185,
+  "text": "What's the deal with no cryptocurrency on your app?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 186,
+  "text": "I ordered a card but it has not arrived. Help please!",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 187,
+  "text": "What type of deposits do you accept into my account?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 188,
+  "text": "Why can't I see my topup in my wallet anymore?",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 189,
+  "text": "I want information about the source of funds.",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 190,
+  "text": "Can I link another card to my account?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 191,
+  "text": "What should I do if I lost my card?",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 192,
+  "text": "someone stole my money",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 193,
+  "text": "what is the process for setting up a pin",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 194,
+  "text": "What stores will take my credit card as payment?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 195,
+  "text": "how long does it take to post atm with drawl",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 196,
+  "text": "Where is my card accepted?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 197,
+  "text": "Top up on my Google Pay isn't working.",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 198,
+  "text": "What things do I need to verify my identity?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 199,
+  "text": "how do I top up my money automatically",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 200,
+  "text": "I see that I have been charged multiple times for the same transaction.",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 201,
+  "text": "How long will it take to get to me?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 202,
+  "text": "I couldn't do a transfer to an account",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 203,
+  "text": "How old do my children need to be to open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 204,
+  "text": "I used the wrong ping too many times and now the account is blocked.  How do I unblock?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 205,
+  "text": "Why is my balance the same?  I processed a transfer.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 206,
+  "text": "Help!  The atm won't give me my card back.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 207,
+  "text": "How do people send me money?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 208,
+  "text": "Topping up my card is not working because I believe the top up is pending",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 209,
+  "text": "I did not make this card payment.",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 210,
+  "text": "I've transferred money before without issue but now I am encountering an error stating that it isn't possible. Why is that?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 211,
+  "text": "price of physical card",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 212,
+  "text": "Why did my my transfer get declined?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 213,
+  "text": "I made a transaction and it is taking a very long time to go through.",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 214,
+  "text": "I am being charged a transfer fee aren't they free?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 215,
+  "text": "Does topping up my card have a fee?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 216,
+  "text": "I paid with card and I think there was a fee applied.",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 217,
+  "text": "Why can't I find my PIN?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 218,
+  "text": "How long does it take to authorise a payment?",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 219,
+  "text": "Help!  My wallet was stolen and someone is taking money out.  I need this money!  What can I do?",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 220,
+  "text": "Do you support the EU?",
+  "gold": "country_support"
+ },
+ {
+  "i": 221,
+  "text": "I can't recall my passcode and need to reset it.",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 222,
+  "text": "Why doesn't a return show up im my account from a purchase I made?",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 223,
+  "text": "Why has payment been returned?",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 224,
+  "text": "I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 225,
+  "text": "How do I open up an account for my child?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 226,
+  "text": "The application reverted my top-up.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 227,
+  "text": "Where can I obtain my virtual card?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 228,
+  "text": "Do you accept exchanges to EUR?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 229,
+  "text": "Is there a limit to how many transactions I can make on one disposable card?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 230,
+  "text": "How often do your exchange rates change",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 231,
+  "text": "I'd like to have another card",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 232,
+  "text": "Can i deposit my salary to this account?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 233,
+  "text": "I want one of those virtual cards!",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 234,
+  "text": "If I need more cards, are there any fees?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 235,
+  "text": "Now that I live in the US how can I get a card?",
+  "gold": "country_support"
+ },
+ {
+  "i": 236,
+  "text": "i want to track the card you sent",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 237,
+  "text": "Does delivery to the US take long?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 238,
+  "text": "The conversion rate on the ATM that I used with foreign currency was wrong.",
+  "gold": "wrong_exchange_rate_for_cash_withdrawal"
+ },
+ {
+  "i": 239,
+  "text": "I want to know how many different currencies my money can be in",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 240,
+  "text": "help me obtain a virtual card",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 241,
+  "text": "How do I accept exchanges to EU?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 242,
+  "text": "I bought something in a foreign currency but the rate applied is wrong!",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 243,
+  "text": "My friends want to top up my account",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 244,
+  "text": "Tell me how to go about activating my new card?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 245,
+  "text": "There must be an issue, why has my card been cancelled?",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 246,
+  "text": "What places will accept my card for payment?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 247,
+  "text": "What do i have to do to change my name?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 248,
+  "text": "I think I see a withdraw I did not make.",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 249,
+  "text": "Can you explain why there is a payment showing twice?",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 250,
+  "text": "Why hasn't my recipient received their money?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 251,
+  "text": "How can I activate my card>",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 252,
+  "text": "Help! I forgot my PIN and have been locked out of using my card.",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 253,
+  "text": "How do I top up my card?",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 254,
+  "text": "What all is needed to verify the top-up card?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 255,
+  "text": "The ATM won't give me my card back.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 256,
+  "text": "Will any business take this card?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 257,
+  "text": "My card was confiscated by an ATM. How do I get my card back?",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 258,
+  "text": "I was mugged yesterday and they took everything.  I can't access my app.  What are my next steps?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 259,
+  "text": "I tried to get $100 but I just got $20",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 260,
+  "text": "My card stopped working when I use it",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 261,
+  "text": "Nothing goes through on my card.",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 262,
+  "text": "My bank transfer is still not showing up in my account.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 263,
+  "text": "I need help. I asked for a refund from a merchant a while ago, but I have not gotten my money back. I keep checking my account, but nothing is showing up. What should I do now?",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 264,
+  "text": "What ATMs is the card okay to use at?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 265,
+  "text": "How do I contact customer support about a transfer?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 266,
+  "text": "Would I be able to get a refund for something I bought?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 267,
+  "text": "This company sucks! Can you delete my account?",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 268,
+  "text": "I have a pending cash withdrawal",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 269,
+  "text": "A cash withdrawal is showing up that I didn't do.",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 270,
+  "text": "How do I know if my top up was unsuccessful?",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 271,
+  "text": "My top-up isn't working.",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 272,
+  "text": "How do I change GBP to AUD?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 273,
+  "text": "In terms of holding and exchange, what fiat currencies do you use.",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 274,
+  "text": "My phone was stolen, what do I do?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 275,
+  "text": "Are there any hindrances to using a disposable virtual card?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 276,
+  "text": "I believe my card has been stolen, what can I do about this situation? It's urgent.",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 277,
+  "text": "I topped up but the app reverted it",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 278,
+  "text": "Something went wrong with my withdrawal. The amount of money isn't right.",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 279,
+  "text": "Will I be charged for topping up by card?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 280,
+  "text": "do the details of my profile have to match my documents",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 281,
+  "text": "I tried using my card and it kept getting declined, Why?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 282,
+  "text": "How do I check my security settings to allow contactless pay?",
+  "gold": "contactless_not_working"
+ },
+ {
+  "i": 283,
+  "text": "What locations are you in?",
+  "gold": "country_support"
+ },
+ {
+  "i": 284,
+  "text": "what is the most i can top up?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 285,
+  "text": "Is there a charge or discount if I use a European bank in a top up?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 286,
+  "text": "This company is bad, please delete my account.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 287,
+  "text": "When I topped up, the app reverted my funds.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 288,
+  "text": "Can I get my card expedited?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 289,
+  "text": "I'm really stuck. I don't know why but my card payment has not gone through.",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 290,
+  "text": "Salary in GBP has been received, does it need to be configured elsewhere?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 291,
+  "text": "Tell me how I can exchange between different currency.",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 292,
+  "text": "I got some cash of an ATM earlier but this shows up as pending in the app. How can this be still pending, I've got the cash already?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 293,
+  "text": "I'm not sure why my top up request was denied",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 294,
+  "text": "Hi,  Please help me, as i have transferred some amount but receiver did not get the same amount. He received a bit less. Due to this again i need to transfer the difference.   I have transferred money but beneficiary's account is credited with less amount. Now i have transfer the difference of the amount. I think there is some issue, could you please look into this.",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 295,
+  "text": "How do I link to my credit card with you?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 296,
+  "text": "I broke my card",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 297,
+  "text": "Can I use my card anywhere I want?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 298,
+  "text": "Can i cancel a charge?",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 299,
+  "text": "I believe I left my smartphone at the hotel I was staying at.",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 300,
+  "text": "Why have I been charged twice for the same transaction?",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 301,
+  "text": "I have been charged twice",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 302,
+  "text": "How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 303,
+  "text": "If my phone is missing, can I block someone from using the app?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 304,
+  "text": "If I request that my funds be held, what currencies do you use?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 305,
+  "text": "Hi. I'm a new customer to your system and I think something isn't working right - or maybe it is. Maybe you can confirm. I tried to top up today (my first time ever) and it's been stuck at \"pending\" for over an hour now. Is it supposed to do this or is there something wrong in the system?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 306,
+  "text": "How do I reset the passcode?",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 307,
+  "text": "still waiting on that card",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 308,
+  "text": "atm would not give me cash",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 309,
+  "text": "What should I do if I see a payment I didn't make?",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 310,
+  "text": "What is the cause that the transfer shows as pending?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 311,
+  "text": "Why is identity verification mandatory?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 312,
+  "text": "Why did I get a transfer declined?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 313,
+  "text": "Is my salary eligible for this?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 314,
+  "text": "My transfer is pending.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 315,
+  "text": "Looks like my card payment was duplicated. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 316,
+  "text": "Will I be charged a fee if I receive a SEPA transfer",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 317,
+  "text": "I have withdrawn cash from ATM but i received the wrong amount. I want cash back as in app its showing actual amount which i got. Please help me in this.",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 318,
+  "text": "The app will not let me into my account.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 319,
+  "text": "Will you accept my other card from the U.S.?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 320,
+  "text": "What's a pending transaction? My card was declined at an ATM, but my account says it's still pending. Can I cancel the payment?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 321,
+  "text": "Is it possible to verify a top up?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 322,
+  "text": "I thought transfers were free, why was I charged a fee?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 323,
+  "text": "What fiat currencies are used for holding transactions?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 324,
+  "text": "Are both Visa and Mastercard accepted?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 325,
+  "text": "How long with my cash withdrawal stay pending for?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 326,
+  "text": "Why is it taking so long for my cash withdrawal to no longer show as pending?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 327,
+  "text": "Where do I go to get the code to verify the top up card?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 328,
+  "text": "My card has been swallowed by an ATM",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 329,
+  "text": "How many days does a transfer from the US take?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 330,
+  "text": "Can I transfer money to a beneficiery?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 331,
+  "text": "Is there a reason my top up hasn't gone through",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 332,
+  "text": "I tried to take money from my card, but it didn't work. Later I saw that the transaction is still in progress. What's goign on?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 333,
+  "text": "I think my card payment has been stopped",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 334,
+  "text": "Can I have it add money at certain time intervals when I travel?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 335,
+  "text": "I didn't get all the cash I requested for at the ATM",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 336,
+  "text": "I need my card now!",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 337,
+  "text": "My daughter needs a card. Can I give her one of mine that's linked to my account?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 338,
+  "text": "Do you support the exchange of EUR from my currency.",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 339,
+  "text": "It will be fine to use at any establishment that accepts Mastercard.",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 340,
+  "text": "left phone at hotel, how to access app",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 341,
+  "text": "What is the minimum age?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 342,
+  "text": "I need to transfer funds into my account. How can I do this?",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 343,
+  "text": "I believe my money did not go through with my top up, was there a problem on your end?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 344,
+  "text": "How do I get my top-up verification code?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 345,
+  "text": "When trying to get more than one card is there a extra amount that needs to be paid?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 346,
+  "text": "I'm not okay with this fee on my statement.",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 347,
+  "text": "I cannot make transactions with my virtual card.",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 348,
+  "text": "can you assist me with the auto top up ?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 349,
+  "text": "How can I process a refund for something I purchased?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 350,
+  "text": "Hello I made a bank transfer couple hours ago from my UK account but it doesn't show up yet. Can you please check if everything is alright with it?",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 351,
+  "text": "Can I receive a new card while I am in China?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 352,
+  "text": "can you tell me why my transfer failed?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 353,
+  "text": "I am travelling for two more weeks but really need to change my PIN asap. What do I do?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 354,
+  "text": "May I choose between Visa and Mastercard?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 355,
+  "text": "What happened to the cash that I tried to deposit into my account? It's gone!",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 356,
+  "text": "Why do you charge fees on card payments?",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 357,
+  "text": "Are both Visa and Mastercard offered?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 358,
+  "text": "Where can I use my card?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 359,
+  "text": "I found an unauthorized card payment",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 360,
+  "text": "I made a purchase and it says it's pending. What does that mean?",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 361,
+  "text": "How do I deal with a blocked PIN?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 362,
+  "text": "So, I tried topping up my card for the today. Unfortunately, it failed. A couple of days back I used it and it works fine. Can you double check and tell me what's going on?",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 363,
+  "text": "I am experiencing difficulty providing my identity.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 364,
+  "text": "For how long will my transfer be pending?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 365,
+  "text": "There is a suspicious cash withdraw on the account.",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 366,
+  "text": "When should I expect my card?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 367,
+  "text": "What is the tracking number for the card you sent?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 368,
+  "text": "My transfer hasn't gone through yet.",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 369,
+  "text": "My card is just not working at this time.",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 370,
+  "text": "Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 371,
+  "text": "How do I interconvert between AUD and GBP?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 372,
+  "text": "How fast can you deliver?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 373,
+  "text": "Is there a reason I was charged a fee to transfer?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 374,
+  "text": "When will my funds transfer?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 375,
+  "text": "How long to I have to wait for a transfer to reach my account?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 376,
+  "text": "In what countries do you do business?",
+  "gold": "country_support"
+ },
+ {
+  "i": 377,
+  "text": "My account is blocked, how do I log in now",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 378,
+  "text": "Someone else used my card!",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 379,
+  "text": "my card was not in the mail again can you advise?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 380,
+  "text": "My top-up was cancelled; will I receive a refund?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 381,
+  "text": "Why is there a direct debit I didn't make showing in the app?",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 382,
+  "text": "Can I use my account without verifying my identity?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 383,
+  "text": "Could you explain why my top-up has gone through yet?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 384,
+  "text": "I tried activating my bill of fare and it didn't workplace",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 385,
+  "text": "There was an extra charge when I made a transfer.",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 386,
+  "text": "for some reason I am having a problem with verifying my identity.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 387,
+  "text": "What are the fees to get a physical card?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 388,
+  "text": "why isnt top up working",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 389,
+  "text": "How do I do a successful transfer to an account?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 390,
+  "text": "How do I know when my card will arrive?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 391,
+  "text": "I receive my salary in GBP. Do I need to configure this somehwere?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 392,
+  "text": "I tried verifying my ID, but it won't let me.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 393,
+  "text": "How do I go through the process of currency exchange?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 394,
+  "text": "My PIN is blocked, what do I do?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 395,
+  "text": "which kind of documentation do I need for identity check?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 396,
+  "text": "I'm in Spain and my stuff has been stolen. My card was with it and I need a new one shipped and the old one frozen.",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 397,
+  "text": "Can I exchange currencies with my account?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 398,
+  "text": "My card's expiring, what happens now?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 399,
+  "text": "What do I do for the identity check?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 400,
+  "text": "There is a strange payment on my statement. What should I do?",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 401,
+  "text": "I want to change my name.",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 402,
+  "text": "How can I top-up my card?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 403,
+  "text": "I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 404,
+  "text": "Can I freeze my card right now?",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 405,
+  "text": "Why do you charge for payments? Why aren't your charges clearly laid out in the agreement?",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 406,
+  "text": "I used the ATM machine to get money out for Holiday shopping and saw the outrageous charges. Why is that? I would not have used the ATM if I had known!",
+  "gold": "wrong_exchange_rate_for_cash_withdrawal"
+ },
+ {
+  "i": 407,
+  "text": "There is a charge on my card that I did not make",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 408,
+  "text": "What would the approximate delivery date be if I transferred something urgently to China?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 409,
+  "text": "Why did my cash get charged a fee that should not be there.",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 410,
+  "text": "Was my top up reversed?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 411,
+  "text": "Why is my withdrawal still pending?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 412,
+  "text": "My card doesn't work.",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 413,
+  "text": "The cash withdrawal exchange rate is not correct.",
+  "gold": "wrong_exchange_rate_for_cash_withdrawal"
+ },
+ {
+  "i": 414,
+  "text": "How much can I expect to pay to top up a US card?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 415,
+  "text": "I need to change my account details",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 416,
+  "text": "Where did this 1 euro fee come from?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 417,
+  "text": "I am still waiting for my card after 1 week.  Is this ok?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 418,
+  "text": "What's the most disposable cards I can have?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 419,
+  "text": "Can you unlock my pin? I think I entered the wrong pin too many times.",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 420,
+  "text": "Where's the best place to get a disposable virtual card?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 421,
+  "text": "I sent a cheque  a few days ago and nothing has happened to my account yet. Can you please check on this for me?",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 422,
+  "text": "Did you start charging for cash withdrawals? I thought it was free so far but noticed suddendly there is a fee. How much do I need to pay?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 423,
+  "text": "I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 424,
+  "text": "How can my friend send me money?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 425,
+  "text": "Double check your funds may be declined",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 426,
+  "text": "My transfer keeps failing and I just want to transfer the money can you please make it work?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 427,
+  "text": "Where is the tracking number for the card you sent me?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 428,
+  "text": "Why was I charged a fee for withdrawing cash?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 429,
+  "text": "Will you be able to send the new card to China?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 430,
+  "text": "Do I have to pay any fees in order to receive money?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 431,
+  "text": "I know that I am able to make transfers for free.  That was something that I valued.  After I bought something online from abroad I noticed that I got charged a fee?  What is this and can it be removed?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 432,
+  "text": "Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 433,
+  "text": "I am concerned about the security in my account and would like to make a dispute.",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 434,
+  "text": "Where do I find the top-up verification code?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 435,
+  "text": "I received my salary in GBP. How do I change this to my currency?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 436,
+  "text": "I would like to refill my account using SWIFT.",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 437,
+  "text": "The refund isn't showing up on my account.",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 438,
+  "text": "Will you reinstate my PIN?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 439,
+  "text": "Can you tell me why I noticed a $1 charge on my statement?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 440,
+  "text": "Why isn't my PIN available yet?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 441,
+  "text": "There was a transaction from two weeks ago from a business that I don't know. I'm fairly certain it wasn't me who made it, but is it an option to trace it to confirm?",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 442,
+  "text": "Why is there an extra dollar charged to my account?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 443,
+  "text": "What type of ATMs accept this card?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 444,
+  "text": "Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 445,
+  "text": "For what reason would a top up be reverted and returned to my account?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 446,
+  "text": "If I need GBP instead of AUD what do I do?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 447,
+  "text": "Where are the locations of ATMs that accept this card?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 448,
+  "text": "Why has my transfer failed?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 449,
+  "text": "I was wondering if there were any discounts offered for frequent currency exchanges?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 450,
+  "text": "Is there a trick to get the disposable virtual card to work?",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 451,
+  "text": "Is a SWIFT transfer okay?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 452,
+  "text": "Is there anywhere my card will not be accepted?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 453,
+  "text": "Hi I'm a new customer and tried topping up for the first time today, seems it's not working, the thing shows up as pending since half an hour already! Please fix it!",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 454,
+  "text": "What are the restrictions to top-offs?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 455,
+  "text": "Can I have a refund?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 456,
+  "text": "What exchange rate do you use?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 457,
+  "text": "I want to know if there is a maximum I can top up.",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 458,
+  "text": "How can i get multiple disposble cards.",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 459,
+  "text": "I would like a refund for something I bought",
+  "gold": "request_refund"
+ },
+ {
+  "i": 460,
+  "text": "I think my top-up was cancelled.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 461,
+  "text": "Why is there a fee for withdrawing?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 462,
+  "text": "My top up is pending.",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 463,
+  "text": "Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 464,
+  "text": "I was at the ATM trying to made a withdraw and I was declined.",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 465,
+  "text": "The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 466,
+  "text": "I think the atm ate my card.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 467,
+  "text": "What cards to do you support to top up.",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 468,
+  "text": "I have been charged a fee for paying with card",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 469,
+  "text": "I'm tired of all the problems I've had. I want to quit this account!",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 470,
+  "text": "There are a few transaction that I don't recognize, I think someone managed to get my card details and use it.",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 471,
+  "text": "Where in the app can I find my PIN?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 472,
+  "text": "How can I order virtual cards?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 473,
+  "text": "Can I use any currency to add money?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 474,
+  "text": "Can you tell me where you get your exchange rates?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 475,
+  "text": "I tried to take out cash but the amount isn't right, so what do I do?",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 476,
+  "text": "How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 477,
+  "text": "I tried to use my card to top up but all of the money has disappeared.",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 478,
+  "text": "My address has updated and I need to change it.",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 479,
+  "text": "I need to verify my identity",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 480,
+  "text": "Is it possible to edit my personal details on the app?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 481,
+  "text": "Can I use app to freeze my card and dispute fraud?",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 482,
+  "text": "My payment was reverted by the app",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 483,
+  "text": "I have paid by my card but payment is still its coming as pending. I think there is some issue please check and let me know when the status will complete.",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 484,
+  "text": "Is there a fee for using a European bank card to top up?",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 485,
+  "text": "I topped up my card but the money disappeared.",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 486,
+  "text": "From where are you getting your exchange rates?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 487,
+  "text": "My top-up for Google Pay isn't working",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 488,
+  "text": "I had a cheque deposited, but I still haven't seen the cash.",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 489,
+  "text": "Is there a limit on how much I can withdraw from my account without being charged?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 490,
+  "text": "Where's the verification code for the top-up card?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 491,
+  "text": "There is a withdrawal that isn't mind in the app.",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 492,
+  "text": "How can I check the exchange rate applied to my transaction?",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 493,
+  "text": "My card is lost! What can I do?",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 494,
+  "text": "Is it possible to top up with cash? If so how do I do it?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 495,
+  "text": "i was supposed to get a refund but my balance hasn't changed, why not?",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 496,
+  "text": "I don't recognize some of the transactions on my card, I think someone must have gotten my card info and used it.",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 497,
+  "text": "There is a problem with my card. Somebody has removed money from my account in a town I haven't been to. Can you please freeze my account immediately?",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 498,
+  "text": "My refund doesn't seem to be showing on my statement.",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 499,
+  "text": "Where can I get my card at?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 500,
+  "text": "why did the app refuse to make an approved payment",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 501,
+  "text": "I believe my credit card was stolen.",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 502,
+  "text": "Why was I declined at the ATM today when I was trying to make a withdraw?",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 503,
+  "text": "It wants me to verify the top up. Why?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 504,
+  "text": "I went to withdraw some cash earlier today, but seems the ATM gave me the wrong amount of cash! The amount showing up in the app is a lot more",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 505,
+  "text": "I don't know why the deposit I made a week ago still hasn't showed up, I really need the money now.",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 506,
+  "text": "I got a extra \u20ac1 fee in my statement",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 507,
+  "text": "I am missing a refund.",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 508,
+  "text": "Do you know if there is a tracking number for the new card you sent me?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 509,
+  "text": "I desperately need to change my PIN, but I'm overseas on vacation right now. How can I do this?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 510,
+  "text": "What is the transfer fee charge?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 511,
+  "text": "There is an unauthorized fee.",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 512,
+  "text": "Weird charges are appearing in my debit account.",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 513,
+  "text": "I am awaiting my refund",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 514,
+  "text": "How long will it take to deliver something to US?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 515,
+  "text": "How do i transfer money using my credit card?",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 516,
+  "text": "Payments from my disposable virtual card don't work",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 517,
+  "text": "Do you guys accept mastercard or visa?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 518,
+  "text": "will i be able to open an account for my daughter",
+  "gold": "age_limit"
+ },
+ {
+  "i": 519,
+  "text": "How long will it take for my ID to verify?",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 520,
+  "text": "There is an important thing from China that I need to transfer. Approximately how long will this take?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 521,
+  "text": "I still don't have my pin.",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 522,
+  "text": "Someone stole my cards!",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 523,
+  "text": "Can I give my friends access to my account so they can top it up for me?",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 524,
+  "text": "Can I used my card even if my phone has been stolen?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 525,
+  "text": "I can't verify my ID.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 526,
+  "text": "What if I need my salary in a different currency?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 527,
+  "text": "Where can I view my PIN?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 528,
+  "text": "I have got out the wrong amount from an ATM. Please tell me the process to get the cash back as in app its showing the amount i have been actually received.",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 529,
+  "text": "I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 530,
+  "text": "Is there a fee for exchanging foreign currencies?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 531,
+  "text": "I made a mistake and need to cancel a transaction",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 532,
+  "text": "My disposable virtual card doesn't seem to work",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 533,
+  "text": "I would like to transfer some money from my other bank account into this one.",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 534,
+  "text": "It doesn't let me verify my identity.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 535,
+  "text": "I was mugged and everything taken.  What do I do to protect my account?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 536,
+  "text": "How can someone send me money?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 537,
+  "text": "I still have not received my new card, I ordered over a week ago.",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 538,
+  "text": "I cannot seem to find my PIN. Where is it?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 539,
+  "text": "I don't like that I have to fill out so much information about my identity.",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 540,
+  "text": "Can i get a throw away card",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 541,
+  "text": "My account balance has not gone up even though I just transferred money into it",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 542,
+  "text": "Why does top-up need verifying?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 543,
+  "text": "What is the activation process on my new card?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 544,
+  "text": "Is it possible to get a Visa here?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 545,
+  "text": "Please terminate my account.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 546,
+  "text": "My funding to my card didn't go through.",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 547,
+  "text": "My new card keeps getting declined. I was very excited to use it for the first time today. Why is this doing this?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 548,
+  "text": "How much do I have to pay for the exchange fee?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 549,
+  "text": "Can you tell my why my card payment has been reverted.",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 550,
+  "text": "What do I do if the ATM ate my card?",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 551,
+  "text": "Can I cancel a transfer",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 552,
+  "text": "Can I have it add money automatically in certain intervals?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 553,
+  "text": "do I need to verify my identity every time I log into my account?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 554,
+  "text": "Why was my card payment reverted?",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 555,
+  "text": "What if I need multiple disposable cards?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 556,
+  "text": "Does it cost to exchange currencies with this card?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 557,
+  "text": "Can I use my card for payment all over the world?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 558,
+  "text": "When do I receive my PIN",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 559,
+  "text": "I got my new card where do I go to activate it?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 560,
+  "text": "Why did I have to pay more when I do it with my card?",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 561,
+  "text": "If I make a top-up are there charges applied?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 562,
+  "text": "What is the base of the exchange rates?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 563,
+  "text": "I am a new customer, and I happened to look at my app and there is a charge I am not familiar with.  Could you tell me why the extra charge is there?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 564,
+  "text": "How can I top up with Google Pay?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 565,
+  "text": "can google pay be used to make a top-up",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 566,
+  "text": "can I have a non virtual card?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 567,
+  "text": "How long does it take to get my card? Can I choose when to receive it?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 568,
+  "text": "Pending transfer?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 569,
+  "text": "I need a refund?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 570,
+  "text": "I'm trying to transfer money into my account.",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 571,
+  "text": "Why did I get less money than I asked for?",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 572,
+  "text": "I tried to make a cash withdrawal and it was declined. Why did this happen?",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 573,
+  "text": "How can I view the source of my available funds?",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 574,
+  "text": "What does a pending transaction mean?",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 575,
+  "text": "Who accepts my card?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 576,
+  "text": "Can I also transfer with SWIFT?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 577,
+  "text": "How long should my new card take to arrive?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 578,
+  "text": "How do I exchange currency?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 579,
+  "text": "When I submit a transfer, it is being declined.  The information I put in has been reviewed.",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 580,
+  "text": "What credit cards are supported?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 581,
+  "text": "can you limit my top up?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 582,
+  "text": "Where do I change my PIN?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 583,
+  "text": "I am not satisfied with your company and would like to delete my accounts!",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 584,
+  "text": "Someone has stolen my card. Even though I have my card with me, someone just made a 500\u00a3 cash withdrawal. Please help as soon as possible.",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 585,
+  "text": "Fix your system. I can't make transfers, I've tried like 5 times already.",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 586,
+  "text": "What happened to my top-up?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 587,
+  "text": "How old do I have to be to open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 588,
+  "text": "I made a transfer 12 hours ago. Why is it still listed as pending?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 589,
+  "text": "I entered the wrong pin too many times and now I am blocked.  Help me unblock!",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 590,
+  "text": "Please delete my account. I am not happy with the service from your company.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 591,
+  "text": "I don't recognise a cash withdrawal",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 592,
+  "text": "My transfer didn't go through.",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 593,
+  "text": "My child needs a card, how can I add them to the account I currently have?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 594,
+  "text": "Am I able to choose my card?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 595,
+  "text": "My latest payment was declined, I was told everything was back to working order. What happened?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 596,
+  "text": "I initiated a Bank transfer form Europe, how long will this take?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 597,
+  "text": "I would like to know why my transfer was declined.",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 598,
+  "text": "How much more do I have to pay to exchange currencies?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 599,
+  "text": "My card was rejected at the store for some reason, can you look into this for me?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 600,
+  "text": "So, I am a new customer and attempted to top up for the very first time today. It's already been pending for half an hour and doesn't seem to be working. I need to please get this fixed.",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 601,
+  "text": "Why would an ATM swallow my card?",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 602,
+  "text": "I have a pending transfer",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 603,
+  "text": "My bank statement doesn't show the cash deposit I made recently.",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 604,
+  "text": "I got topped up but the application reverted it.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 605,
+  "text": "I relocated and need to change my personal details.",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 606,
+  "text": "How do I update my PIN to a new number?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 607,
+  "text": "More than one time this week, I have been charged more than once for the same transaction. Please correct the issue and refund the duplicate charges.",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 608,
+  "text": "I am traveling to Germany, Will I be able to use my card there?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 609,
+  "text": "got married, need to change account name",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 610,
+  "text": "The new card that was just sent to me was declined multiple times yesterday when I tried to use it at a restaurant to pay for my dinner.  I am really disappointed  and embarrassed that my card was denied when I tried to use it to pay for my friend's birthday dinner.",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 611,
+  "text": "can I choose a date for delivery?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 612,
+  "text": "I would like to not have to do the identity verification.",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 613,
+  "text": "Will my card be accepted all over the world?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 614,
+  "text": "Somebody used my card to make a purchase",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 615,
+  "text": "What is the maximum number of transactions I can make with one card?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 616,
+  "text": "Is it possible to have both a Visa and a Mastercard from you?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 617,
+  "text": "Do charge fees for transfers?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 618,
+  "text": "Where can I find the \"auto-top\" feature?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 619,
+  "text": "Since my card is about to expire, I need a new one.",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 620,
+  "text": "Will I be charged if someone needs to send me money?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 621,
+  "text": "why do i not have a virtual card",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 622,
+  "text": "I want to know why I have been unable to withdrawn funds.",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 623,
+  "text": "Is there a charge for topping up by transfer?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 624,
+  "text": "How long until my friend receives my transaction?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 625,
+  "text": "Can you tell me what currency I can have?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 626,
+  "text": "I bought something but now I would like a refund. How do I do that?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 627,
+  "text": "If I lost my phone, can someone use my account?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 628,
+  "text": "show me how to top up with my card",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 629,
+  "text": "I was charged a fee when making this transfer, and I don't think I should have been!",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 630,
+  "text": "Your service is terrible,.  Delete my account,",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 631,
+  "text": "I would appreciate it if I could get an item refunded",
+  "gold": "request_refund"
+ },
+ {
+  "i": 632,
+  "text": "How do I change currencies to euros?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 633,
+  "text": "I transferred money but the recipient says it has not arrived. Why would this be?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 634,
+  "text": "I tried to make a transfer and it was declined. Why?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 635,
+  "text": "Why could I not choose cash at the ATM?",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 636,
+  "text": "I didn't take out money from an ATM but my app statement shows that I did. How can I fix this?",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 637,
+  "text": "I need to know your exchange rates.",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 638,
+  "text": "I would like to transfer money from my other bank account into this one.",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 639,
+  "text": "Can you tell me what to do to reset my passcode?",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 640,
+  "text": "I was taking out funds and was unable to regain my card.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 641,
+  "text": "My card has not arrived yet, where is it?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 642,
+  "text": "Do all ATMs take this card?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 643,
+  "text": "The app doesn't believe that I am me",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 644,
+  "text": "Is there a reason that the ATM declined my transaction?",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 645,
+  "text": "I want a refund for my purchase",
+  "gold": "request_refund"
+ },
+ {
+  "i": 646,
+  "text": "I had to pay in order to do a transfer",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 647,
+  "text": "I was charged for something I didn't expect",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 648,
+  "text": "I want to add money but don't know what currencies you accept, can you tell me?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 649,
+  "text": "What are my remedies if I think I was charged twice for the same expense?",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 650,
+  "text": "My card is very close to expiring. When can I order a new one and how do I do so?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 651,
+  "text": "There is a fraudulent charge on my statement.",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 652,
+  "text": "I still haven't seen a refund on my account",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 653,
+  "text": "If I need to exchange currency is there an extra fee?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 654,
+  "text": "when does the rate get determined",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 655,
+  "text": "Why was I declined getting cash?",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 656,
+  "text": "What is the limit to number of transactions I can do with a disposable card?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 657,
+  "text": "My phone is not with me at the moment so I will not be able to access the app.",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 658,
+  "text": "Where do I need to live to get support?",
+  "gold": "country_support"
+ },
+ {
+  "i": 659,
+  "text": "Can you help me get rid of my account?",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 660,
+  "text": "I have a top up that didn't go through.  Why?",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 661,
+  "text": "I can't top up my account using my American Express with Apple Pay.",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 662,
+  "text": "Where did your guys exchange rates come from?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 663,
+  "text": "I bought some stuff this morning but the payment shows as pending",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 664,
+  "text": "My transfer did not seem to work.",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 665,
+  "text": "How are you determining your exchange rates?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 666,
+  "text": "Can I have a auto top-up when my account is short?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 667,
+  "text": "I tried to buy something online yesterday but it wouldn't stop saying declined. Tried again today but same thing happened. What's Broken?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 668,
+  "text": "My card's frozen, what can I do?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 669,
+  "text": "I don't like your company. Delete my account.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 670,
+  "text": "Are there limits to top-ups?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 671,
+  "text": "Where are cards delivered to?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 672,
+  "text": "I made a deposit of cash and check that has not been added to my balance.",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 673,
+  "text": "How do I get my disposable virtual card to work?",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 674,
+  "text": "Is there a way to transfer funds directly from my card?",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 675,
+  "text": "Im waiting for my transaction to go through.",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 676,
+  "text": "When will my transfer go through?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 677,
+  "text": "i know i entered the right info, but my top up isn't in my balance",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 678,
+  "text": "Is it possible to make several disposable cards in a day?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 679,
+  "text": "Can I have a card after my first one?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 680,
+  "text": "Can I get a card outside the UK?",
+  "gold": "country_support"
+ },
+ {
+  "i": 681,
+  "text": "How can I fix my card, it got declined twice.",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 682,
+  "text": "Causes of top-up cancellation",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 683,
+  "text": "I checked the app and saw an extra cash withdrawal that I didn't authorize",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 684,
+  "text": "Is there a way I can get my ATM card back from the machine?",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 685,
+  "text": "Why did I get a fee?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 686,
+  "text": "What is the reason for this fee I got after a simple cash withdrawal?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 687,
+  "text": "my atm cash out is still pending",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 688,
+  "text": "I think someone has access to my card numbers that shouldn't.",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 689,
+  "text": "What currencies or cards do you support for topping up?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 690,
+  "text": "I transferred some money but it is yet to arrive.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 691,
+  "text": "There is a fee I don't recognize on my statement.",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 692,
+  "text": "The rate applied to my foreign purchase was incorrect",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 693,
+  "text": "I want to top-up using cash",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 694,
+  "text": "I made a card payment and a fee is showing up?",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 695,
+  "text": "Where do you guys acquire your exchange rate?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 696,
+  "text": "What'll it charge me for a SEPA transfer?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 697,
+  "text": "I just lost my wallet and I see that they are already withdrawing money from my account. How can I stop this?",
+  "gold": "cash_withdrawal_not_recognised"
+ },
+ {
+  "i": 698,
+  "text": "How young can someone be in order to open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 699,
+  "text": "ATM still has my card",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 700,
+  "text": "My card got lost.",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 701,
+  "text": "I am trying to make a transfer and am unsuccessful, can you please tell me why?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 702,
+  "text": "What is accepted in regards to cards and currencies?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 703,
+  "text": "Why isn't my virtual card working?",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 704,
+  "text": "Where is the cash from my cheque I recently deposited?",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 705,
+  "text": "I understand that this is extremely late. After going over my transactions for the last couple of months I noticed a large charge that I'm sure I did not make. Is there anyway I can still dispute this?",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 706,
+  "text": "I would like to revert a transaction I did this morning",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 707,
+  "text": "When my card expires what happens to my account?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 708,
+  "text": "My top up hasn't worked, it's been stuck in pending for the last couple hours",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 709,
+  "text": "I can not find my card pin.",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 710,
+  "text": "I thought cash withdrawals didn't have a fee",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 711,
+  "text": "How much will I get with the exchange rate?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 712,
+  "text": "Where is the card PIN?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 713,
+  "text": "What is the next step if my card is about to expire.",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 714,
+  "text": "Show me please how to reset my passcode.",
+  "gold": "passcode_forgotten"
+ },
+ {
+  "i": 715,
+  "text": "How long will this card payment stay pending?",
+  "gold": "pending_card_payment"
+ },
+ {
+  "i": 716,
+  "text": "im not sure what this charge is for",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 717,
+  "text": "When can I expect to receive my new card?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 718,
+  "text": "Can I use my card anywere?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 719,
+  "text": "If I receive foreign currencies, am I able to exchange them on the app?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 720,
+  "text": "I am having issues with identity verification",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 721,
+  "text": "I need help activating my new card.",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 722,
+  "text": "Can you provide a reason as to why my transfer did not work?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 723,
+  "text": "Why does my statement have these extra charges?",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 724,
+  "text": "My card has been compromised",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 725,
+  "text": "A transfer to an account was not allowed",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 726,
+  "text": "Next month my card will expire, do I need to order a new one?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 727,
+  "text": "I was charged on my account that shouldn't be there.",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 728,
+  "text": "i need my card quick",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 729,
+  "text": "The  money I transferred does not show in the balance.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 730,
+  "text": "What are the limits to using disposable virtual cards?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 731,
+  "text": "Can I link an existing card?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 732,
+  "text": "Need to deposit a cheque into my account",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 733,
+  "text": "I would like to see the source of my money.",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 734,
+  "text": "Can I exchange between GBP and USD on the app?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 735,
+  "text": "I bought something and returned it and the money from the return isn't in my account.",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 736,
+  "text": "I don't understand where this debit came from and want it removed.",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 737,
+  "text": "I would like to delete my account please.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 738,
+  "text": "I've notice I was charged for withdrawing cash, can you explain why?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 739,
+  "text": "My statement doesn't show that a refund has processed",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 740,
+  "text": "Am I free to top-up as much as I want?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 741,
+  "text": "My new pin needs to be set.",
+  "gold": "change_pin"
+ },
+ {
+  "i": 742,
+  "text": "I'm not familiar with a card payment.",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 743,
+  "text": "If you send me more cards, are there any charges?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 744,
+  "text": "Hello. I checked my transactions and saw I was double charged on my card for a restaurant visit. I would like to get my money back.",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 745,
+  "text": "Why am i to verify the top-ups?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 746,
+  "text": "I requested a refund from a store but it hasn't arrived.",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 747,
+  "text": "Payment i did not do",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 748,
+  "text": "How can I top up my account with a card?",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 749,
+  "text": "It seems my top up is reverted?",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 750,
+  "text": "Can you explain where I can find the auto-top option?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 751,
+  "text": "Where can I go to update my personal profile?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 752,
+  "text": "I have a transfer that's pending and wanted to know how long it is going to take to process?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 753,
+  "text": "What can I use my card to pay for?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 754,
+  "text": "Do you charge for physical cards",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 755,
+  "text": "How many cards can I have for one account?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 756,
+  "text": "How many disposable cards is the limit?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 757,
+  "text": "What is my foreign exchange rate?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 758,
+  "text": "What will I be charged for a physical card?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 759,
+  "text": "Where's the money that got charged to my card? It's not showing up in my account balance",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 760,
+  "text": "What's the right way to activate my card?",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 761,
+  "text": "I have a duplicate payment showing",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 762,
+  "text": "Is there a reason why my transaction is taking so long?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 763,
+  "text": "What kind of ATM's can I use?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 764,
+  "text": "IM still waiting for my account to update from a cash deposit?",
+  "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ {
+  "i": 765,
+  "text": "What can I use a virtual disposable card for?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 766,
+  "text": "I need help changing my last name on my account.",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 767,
+  "text": "Where can I go to modify my detail?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 768,
+  "text": "Is there a fee for exchanging currencies?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 769,
+  "text": "I would like to reactivate my card.",
+  "gold": "card_linking"
+ },
+ {
+  "i": 770,
+  "text": "My transaction to pay for an item was returned to my account.",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 771,
+  "text": "Where is the money that I asked for? I asked for more than I got!",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 772,
+  "text": "How come I was charged extra when I withdrew cash?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 773,
+  "text": "Where should my card work?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 774,
+  "text": "Is there a disposable virtual card I can order?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 775,
+  "text": "I need a new card, my current card is nearly expired.",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 776,
+  "text": "can I transfer my salary if it's in a different currency?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 777,
+  "text": "Is it acceptable to use my card anywhere?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 778,
+  "text": "I was getting cash and can't get my card back.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 779,
+  "text": "How can I tell where my funds came from?",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 780,
+  "text": "My card didn't work in one of the shops.",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 781,
+  "text": "Where do I go if I want to link my new card?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 782,
+  "text": "Is my card broken?",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 783,
+  "text": "It is impossible to verify my identity",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 784,
+  "text": "Which credit or debit cards can I use to top up?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 785,
+  "text": "I was looking to buy another card today.",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 786,
+  "text": "Will filling stations accept my card?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 787,
+  "text": "what is my card PIN",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 788,
+  "text": "I don't recognize a debit payment that was made and would like to find out about the payment.",
+  "gold": "direct_debit_payment_not_recognised"
+ },
+ {
+  "i": 789,
+  "text": "I cannot use my disposable virtual card.",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 790,
+  "text": "Can I use this account to receive my salary?",
+  "gold": "receiving_money"
+ },
+ {
+  "i": 791,
+  "text": "What are the rules for transferring to a beneficiary?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 792,
+  "text": "What can I do to verify my identity?",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 793,
+  "text": "Why was the transfer declined?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 794,
+  "text": "Are there extra charges for exchanging currency?",
+  "gold": "exchange_charge"
+ },
+ {
+  "i": 795,
+  "text": "Who can top up my accounts?",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 796,
+  "text": "Which ATMs accept this card?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 797,
+  "text": "I was charged for a cash withdrawal.",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 798,
+  "text": "I don't know where this transaction came from?",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 799,
+  "text": "And what about the Card's PIN?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 800,
+  "text": "My card is about to expire. What do I need to do?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 801,
+  "text": "Can you help me sign up for a virtual card?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 802,
+  "text": "What is the age to open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 803,
+  "text": "The ATM gave me less cash than I requested",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 804,
+  "text": "Does Google Play have an app to Top up?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 805,
+  "text": "Can my daughter open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 806,
+  "text": "I want to transfer money to a beneficiery. Why can't I?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 807,
+  "text": "As for limits are top ups included?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 808,
+  "text": "i was charged when i used a us issued card. why and what cards are free to use to add money",
+  "gold": "top_up_by_card_charge"
+ },
+ {
+  "i": 809,
+  "text": "I only own one other credit card from the USA. Will it be accepted?",
+  "gold": "supported_cards_and_currencies"
+ },
+ {
+  "i": 810,
+  "text": "Please check payments on my card. There is a duplicate and I only bought it once.",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 811,
+  "text": "How do I change my information?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 812,
+  "text": "Help me set up a new PIN?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 813,
+  "text": "What do I need to do to change the address on my account?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 814,
+  "text": "What is the best way to exchange currency between USD and GBP using your app?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 815,
+  "text": "The ATM didn't give me the the withdraw amount requested.",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 816,
+  "text": "I am not being recognized by the app.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 817,
+  "text": "Why did I not get a virtual card yet?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 818,
+  "text": "Is there places where I can't withdraw money?",
+  "gold": "atm_support"
+ },
+ {
+  "i": 819,
+  "text": "What is the process of obtaining a disposable virtual card",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 820,
+  "text": "Why can't I verify my id?",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 821,
+  "text": "How do I view the card I received in the app?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 822,
+  "text": "May I have another card?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 823,
+  "text": "What is the youngest someone can be to open an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 824,
+  "text": "My address needs to be revised.",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 825,
+  "text": "There is an extra charge on my app that I was not told about or I was aware of!",
+  "gold": "extra_charge_on_statement"
+ },
+ {
+  "i": 826,
+  "text": "Is my cash withdrawal pending?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 827,
+  "text": "Why is it asking me to verify my identity",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 828,
+  "text": "What is the verification code on a top-up?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 829,
+  "text": "Is the system down? I've been trying to do a transfer and have failed?",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 830,
+  "text": "What is the best way to exchange currency?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 831,
+  "text": "How do I link a new card?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 832,
+  "text": "Can I make transfers before identity verification?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 833,
+  "text": "I was retrieving money and my card wouldn't remove.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 834,
+  "text": "I got double charged for a payment so how do I fix that?",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 835,
+  "text": "My payment has been declined, I thought this issue was fixed!",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 836,
+  "text": "Do you know what the restriction of the disposable cards are?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 837,
+  "text": "Is there a maximum i can top up?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 838,
+  "text": "Hi! I was wondering if you can help me. I used the city centre ATM to get some cash, but the machine declined my card. My account shows that transaction is still pending. I didn't receive the money, so please cancel that transaction.",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 839,
+  "text": "The app reverted what I topped up.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 840,
+  "text": "The ATM won't give back my card",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 841,
+  "text": "My card was taken from me",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 842,
+  "text": "Which country's currency do you support?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 843,
+  "text": "My phone was stolen yesterday.  What should I do?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 844,
+  "text": "What information do you need to verify my Source of Funds?",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 845,
+  "text": "Whats the delivery time to the United States?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 846,
+  "text": "Hey, my card was declined at an ATM in the city centre theatre. My account says the transaction is pending, though. I didn't get the money, though, so what does that mean?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 847,
+  "text": "What is the fee to receive money?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 848,
+  "text": "How much am I charged to receive money?",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 849,
+  "text": "How do disposable cards work?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 850,
+  "text": "Can I set up an automatic top-up for travel.",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 851,
+  "text": "I would like to create a disposable virtual card. How do I go about doing that?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 852,
+  "text": "How do I go about setting up an account for my daughter?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 853,
+  "text": "How do I claim a refund?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 854,
+  "text": "If I don't want a physical card can i get a virtual version?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 855,
+  "text": "Am I able to change my PIN at any cash machines?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 856,
+  "text": "How do I top-up using cash?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 857,
+  "text": "i transfered however its still pending",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 858,
+  "text": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 859,
+  "text": "I cannot prove my own identity.",
+  "gold": "unable_to_verify_identity"
+ },
+ {
+  "i": 860,
+  "text": "My card is being declined online. Could you tell me what might be broken or wrong with the account?",
+  "gold": "declined_transfer"
+ },
+ {
+  "i": 861,
+  "text": "The app denied my top-up",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 862,
+  "text": "There is an incoming payment into my account, but it is deactivated. Will they still be processed?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 863,
+  "text": "How are currencies exchanged?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 864,
+  "text": "Where is the transfer I started?",
+  "gold": "transfer_not_received_by_recipient"
+ },
+ {
+  "i": 865,
+  "text": "Is it possible to top up with Apple Pay?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 866,
+  "text": "How long does it take for an international transfer into my account?",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 867,
+  "text": "Is there an auto top-up option?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 868,
+  "text": "there's a delay in my top-up",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 869,
+  "text": "Will I be able to use my card anywhere?",
+  "gold": "card_acceptance"
+ },
+ {
+  "i": 870,
+  "text": "I need to make an immediate cancellation related to a transfer. This was a mistake. Please assist quickly so this does not actually go through.",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 871,
+  "text": "How long does shipping take to get to a US destination?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 872,
+  "text": "My card was topped this morning but I can't see the funds. Why didn't it complete?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 873,
+  "text": "How do I track my card?",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 874,
+  "text": "My phone is lost.  What do I do to prevent someone from using the app?",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 875,
+  "text": "I sent out money, but was charged extra for transferring. Why?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 876,
+  "text": "HOw do I get my card back after the ATM has pulled it in?",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 877,
+  "text": "What other methods are there to verify my identity?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 878,
+  "text": "Why is the exchange rate wrong when I purchase something abroad?",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 879,
+  "text": "How do I order a virtual card?",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 880,
+  "text": "Why am I required to do an identity check?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 881,
+  "text": "How do I change my address?",
+  "gold": "edit_personal_details"
+ },
+ {
+  "i": 882,
+  "text": "When will the transfer go through?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 883,
+  "text": "How long will it take to arrive?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 884,
+  "text": "I need to reorder my virtual card!",
+  "gold": "getting_virtual_card"
+ },
+ {
+  "i": 885,
+  "text": "What do I do when my card expires?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 886,
+  "text": "Why did I have to pay extra because I paid with card?",
+  "gold": "card_payment_fee_charged"
+ },
+ {
+  "i": 887,
+  "text": "How can I get a physical card",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 888,
+  "text": "How do I report my card lost or stolen?",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 889,
+  "text": "My transaction was just declined when I was using my disposable virtual card. What can I do?",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 890,
+  "text": "How can I check to see if my top-up worked?",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 891,
+  "text": "there is a transaction on my account that i didnt make",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 892,
+  "text": "When I tried to pay for my bus ride, the contactless payment wouldn't work. How can I prevent this in the future?",
+  "gold": "contactless_not_working"
+ },
+ {
+  "i": 893,
+  "text": "Is it possible to use Apple Pay to put money in my account?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 894,
+  "text": "What currencies can I hold money in?",
+  "gold": "fiat_currency_support"
+ },
+ {
+  "i": 895,
+  "text": "I tried topping up but my funds seem to be pending. I want to buy something right now, what do I do?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 896,
+  "text": "Do ATM cash withdrawals carry a charge now? They've been free in the past, but all of a sudden I have to pay to make ATM withdrawals?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 897,
+  "text": "Can i make transactions before identity verification is complete?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 898,
+  "text": "How long will it take to get my refund",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 899,
+  "text": "What are the age requirements for opening an account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 900,
+  "text": "This company sucks! Can you terminate my account?",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 901,
+  "text": "How do I set-up my PIN for the new card?",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 902,
+  "text": "I need help getting the virtual card to work.",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 903,
+  "text": "I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 904,
+  "text": "If I started the Bank transfer from Europe, how long will the process take to complete?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 905,
+  "text": "Can I see that history on my funds and where they came from?",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 906,
+  "text": "My refund is missing",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 907,
+  "text": "I'm going to be away for awhile, can I have it add money automatically in certain intervals?",
+  "gold": "automatic_top_up"
+ },
+ {
+  "i": 908,
+  "text": "What are disposable cards?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 909,
+  "text": "Can you tell me why my refund is not showing in my statement?",
+  "gold": "refund_not_showing_up"
+ },
+ {
+  "i": 910,
+  "text": "When I want to transfer money to my account, how can I do that?",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 911,
+  "text": "I tryed to make a top-up with cryptocurrency but the payment was referted.",
+  "gold": "top_up_reverted"
+ },
+ {
+  "i": 912,
+  "text": "Why do you need code verification for my top up?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 913,
+  "text": "I think my card is broken",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 914,
+  "text": "Could you please activate my card",
+  "gold": "activate_my_card"
+ },
+ {
+  "i": 915,
+  "text": "How do I find the exchange rate?",
+  "gold": "exchange_rate"
+ },
+ {
+  "i": 916,
+  "text": "What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 917,
+  "text": "help me find the top-up card's verification code?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 918,
+  "text": "I don't want the transaction to go through now",
+  "gold": "cancel_transfer"
+ },
+ {
+  "i": 919,
+  "text": "What do I do to get a disposable virtual card?",
+  "gold": "get_disposable_virtual_card"
+ },
+ {
+  "i": 920,
+  "text": "How might  I change my PIN?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 921,
+  "text": "Let me know the steps for the identity checks",
+  "gold": "verify_my_identity"
+ },
+ {
+  "i": 922,
+  "text": "Would it be possible to get another card?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 923,
+  "text": "What is the top-ups limit?",
+  "gold": "top_up_limits"
+ },
+ {
+  "i": 924,
+  "text": "May I have a second card?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 925,
+  "text": "Am I able to get a second card?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 926,
+  "text": "Can a card stop working?",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 927,
+  "text": "Atm took my card",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 928,
+  "text": "How do I freeze my account?",
+  "gold": "compromised_card"
+ },
+ {
+  "i": 929,
+  "text": "How do I make my virtual card work?",
+  "gold": "virtual_card_not_working"
+ },
+ {
+  "i": 930,
+  "text": "what is the disposable cards limit?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 931,
+  "text": "What major card payments are accepted?",
+  "gold": "visa_or_mastercard"
+ },
+ {
+  "i": 932,
+  "text": "What currency's can i exchange for?",
+  "gold": "exchange_via_app"
+ },
+ {
+  "i": 933,
+  "text": "Is there something wrong with your website? I tried topping up my account and it's been close to two hours now and it's still at \"pending\" for some reason. I just joined with you guys and this is the first attempt at this, so maybe I'm wrong, but shouldn't this be instant?",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 934,
+  "text": "Who else can top up my account",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 935,
+  "text": "Is Apple Pay a possible top up option?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 936,
+  "text": "Why do you need to know where my money is coming from?",
+  "gold": "verify_source_of_funds"
+ },
+ {
+  "i": 937,
+  "text": "When I made a transfer, there was a fee.  Why?",
+  "gold": "transfer_fee_charged"
+ },
+ {
+  "i": 938,
+  "text": "My phone was stolen",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 939,
+  "text": "the conversion value for my card payments is incorrect.",
+  "gold": "card_payment_wrong_exchange_rate"
+ },
+ {
+  "i": 940,
+  "text": "Is there a fee for extra cards?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 941,
+  "text": "I've tried my card a bunch of times and it never worked.",
+  "gold": "card_not_working"
+ },
+ {
+  "i": 942,
+  "text": "Can I use my Apple Watch to to top up?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 943,
+  "text": "Is there a verification code for top-ups?",
+  "gold": "verify_top_up"
+ },
+ {
+  "i": 944,
+  "text": "How do I top up my card using your app? I'm new to this.",
+  "gold": "topping_up_by_card"
+ },
+ {
+  "i": 945,
+  "text": "How do I report a stolen card?",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 946,
+  "text": "my phone is gone",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 947,
+  "text": "My account shows the card payment cancelled.",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 948,
+  "text": "My card has not arrived yet.",
+  "gold": "card_arrival"
+ },
+ {
+  "i": 949,
+  "text": "I would like to close my account.",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 950,
+  "text": "I want a refund because my package has been taking too long to arrive. How do I go about doing that?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 951,
+  "text": "I made a withdrawal from my account but it has not posted?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 952,
+  "text": "The amount of cash I received was different than what I requested.",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 953,
+  "text": "If I am overseas, how do I change my pin?",
+  "gold": "change_pin"
+ },
+ {
+  "i": 954,
+  "text": "Where do you support?",
+  "gold": "country_support"
+ },
+ {
+  "i": 955,
+  "text": "What is the wait time for a transfer from the US?",
+  "gold": "transfer_timing"
+ },
+ {
+  "i": 956,
+  "text": "Why was a transaction on my card declined?",
+  "gold": "declined_card_payment"
+ },
+ {
+  "i": 957,
+  "text": "Why is a transaction showing as pending when I recieved cash from an ATM?",
+  "gold": "pending_cash_withdrawal"
+ },
+ {
+  "i": 958,
+  "text": "I really need money from my card today, but my card is getting declined. Please help!!",
+  "gold": "top_up_failed"
+ },
+ {
+  "i": 959,
+  "text": "How do I get the Top Up feature on my apple watch working?",
+  "gold": "apple_pay_or_google_pay"
+ },
+ {
+  "i": 960,
+  "text": "When will I see my new balance after making my bank transfer?",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 961,
+  "text": "Do I need to verify my identity to use my account?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 962,
+  "text": "Could you please check one of my transfer which i made few hours ago from my UK bank account, as its not showing yet.",
+  "gold": "balance_not_updated_after_bank_transfer"
+ },
+ {
+  "i": 963,
+  "text": "A transaction is repeated several times on my account.",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 964,
+  "text": "I need to get an actual card so that I can use it for in person transactions. How would I do this?",
+  "gold": "order_physical_card"
+ },
+ {
+  "i": 965,
+  "text": "Can I purchase extra non-virtual cards?",
+  "gold": "getting_spare_card"
+ },
+ {
+  "i": 966,
+  "text": "It looks like I was charged a withdrawal fee for going to my ATM. Why is that because I haven't been charged previously for doing so?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 967,
+  "text": "What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending.",
+  "gold": "pending_top_up"
+ },
+ {
+  "i": 968,
+  "text": "Help me find my card pin!",
+  "gold": "get_physical_card"
+ },
+ {
+  "i": 969,
+  "text": "Can you tell me how to link one of your cards that I already have?",
+  "gold": "card_linking"
+ },
+ {
+  "i": 970,
+  "text": "Someone stole my phone.",
+  "gold": "lost_or_stolen_phone"
+ },
+ {
+  "i": 971,
+  "text": "Is it possible to get a card if I'm not in the UK?",
+  "gold": "country_support"
+ },
+ {
+  "i": 972,
+  "text": "My beneficiary is not allowed, please may I have answer as to why this is?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 973,
+  "text": "What should I do if my card is missing?",
+  "gold": "lost_or_stolen_card"
+ },
+ {
+  "i": 974,
+  "text": "I am highly unsatisfied with this company and want to delete my account!",
+  "gold": "terminate_account"
+ },
+ {
+  "i": 975,
+  "text": "How young can I be to open my own account?",
+  "gold": "age_limit"
+ },
+ {
+  "i": 976,
+  "text": "Please tell me about SWIFT transfers at this bank.",
+  "gold": "top_up_by_bank_transfer_charge"
+ },
+ {
+  "i": 977,
+  "text": "I've tried numerous times to submit a transfer of funds. Why isn't it going through?",
+  "gold": "beneficiary_not_allowed"
+ },
+ {
+  "i": 978,
+  "text": "Can I use my account if the identity verification is not complete?",
+  "gold": "why_verify_identity"
+ },
+ {
+  "i": 979,
+  "text": "Why was my payment cancelled?",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 980,
+  "text": "In my statement there is a payment that is I do not recognize",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 981,
+  "text": "Can you cancel my purchase?",
+  "gold": "request_refund"
+ },
+ {
+  "i": 982,
+  "text": "Why is there a transaction that shows multiple times?",
+  "gold": "transaction_charged_twice"
+ },
+ {
+  "i": 983,
+  "text": "My ATM got stuck and I'm not sure what to do.",
+  "gold": "card_swallowed"
+ },
+ {
+  "i": 984,
+  "text": "I don't know what to do. Should I transfer funds. My account is out of money.",
+  "gold": "transfer_into_account"
+ },
+ {
+  "i": 985,
+  "text": "Why does my transfer say \"pending\"?",
+  "gold": "pending_transfer"
+ },
+ {
+  "i": 986,
+  "text": "How do I use contactless payments?",
+  "gold": "contactless_not_working"
+ },
+ {
+  "i": 987,
+  "text": "Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account.",
+  "gold": "declined_cash_withdrawal"
+ },
+ {
+  "i": 988,
+  "text": "I have not received the amount of cash i was supposed to.",
+  "gold": "wrong_amount_of_cash_received"
+ },
+ {
+  "i": 989,
+  "text": "My card payment was reverted.  Why?",
+  "gold": "reverted_card_payment"
+ },
+ {
+  "i": 990,
+  "text": "Where can I get my PIN unblocked?",
+  "gold": "pin_blocked"
+ },
+ {
+  "i": 991,
+  "text": "Can you get me my card fast?",
+  "gold": "card_delivery_estimate"
+ },
+ {
+  "i": 992,
+  "text": "help me with my transfer",
+  "gold": "failed_transfer"
+ },
+ {
+  "i": 993,
+  "text": "Can I top up using a cheque?",
+  "gold": "top_up_by_cash_or_cheque"
+ },
+ {
+  "i": 994,
+  "text": "What is the limit to disposable cards you can have?",
+  "gold": "disposable_card_limits"
+ },
+ {
+  "i": 995,
+  "text": "An ATM fee was attached to my recent withdrawal.",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 996,
+  "text": "I have a payment I didn't do",
+  "gold": "card_payment_not_recognised"
+ },
+ {
+  "i": 997,
+  "text": "I need a new card since my old one is about to expire.",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 998,
+  "text": "Am I able to order a new card and have it sent to me in China?",
+  "gold": "card_about_to_expire"
+ },
+ {
+  "i": 999,
+  "text": "Why did I get charged a fee when I tried to obtain cash?",
+  "gold": "cash_withdrawal_charge"
+ },
+ {
+  "i": 1000,
+  "text": "What is the source of my funds.",
+  "gold": "verify_source_of_funds"
+ }
+]
