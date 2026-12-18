@@ -2,10 +2,17 @@
 """Figure for Blulama A2 #1 — two panels: in-scope accuracy (with 95% Wilson CIs) and
 out-of-scope false-accept rate. Same grouping, so the story reads left to right."""
 import math
+from pathlib import Path
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+
+# every output path is relative to this file, so `python3 make_fig1.py` works
+# from a fresh clone in any working directory
+REPO = Path(__file__).resolve().parent
+OUT = REPO / "results" / "fig1-accuracy.png"
 
 # config -> condition -> (correct, n)
 ACC = {
@@ -76,6 +83,6 @@ fig.text(0.008, -0.02,
          fontsize=7.4, color="#4b5563")
 
 fig.tight_layout()
-fig.savefig("/home/edlvnet/projects/blulama-bench-a2/results/fig1-accuracy.png",
-            facecolor="white", bbox_inches="tight")
-print("wrote results/fig1-accuracy.png")
+OUT.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(OUT, facecolor="white", bbox_inches="tight")
+print(f"wrote {OUT.relative_to(REPO)}")
