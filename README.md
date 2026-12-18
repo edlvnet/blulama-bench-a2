@@ -199,6 +199,8 @@ python3 -m unittest discover -s tests            # the extraction tests
 - `fetch.sh` — data + weights + runtime, with expected byte sizes
 - `run_expt2.sh` — the whole pipeline in the design's order
 - `results/expt2/` — per-item evidence, calibration output, `gate.json`, `taus.json`, `summary.json`
+- `results/fig1-accuracy.png`, `results/fig2-frontier.png` — the two figures in the post; `results/frontier.json`
+  is the curve behind fig2, and `python3 make_fig1.py` regenerates fig1 from the recorded counts
 - `results/run-expt2.json` — machine, build, flags, seeds, stage wall times
 - `tests/` — extraction unit tests and the captured completion fixture
 
