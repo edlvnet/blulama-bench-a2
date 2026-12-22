@@ -1,5 +1,7 @@
 # blulama-bench-a2 — small-model triage, two ways
 
+[![reproduce](https://github.com/edlvnet/blulama-bench-a2/actions/workflows/reproduce.yml/badge.svg)](https://github.com/edlvnet/blulama-bench-a2/actions/workflows/reproduce.yml)
+
 Reproducible harnesses behind Blulama's A2 experiments. Public data only; no proprietary tickets.
 
 - **Experiment #1** (below): does GGUF quantisation cost accuracy on support-ticket triage, and what actually does?
